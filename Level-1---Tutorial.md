@@ -9,8 +9,8 @@ The player wakes up inside a prison cell, he hears a guard saying he's going awa
 ###Dialogue and User Prompts
 
 <Scene Loads>
-Guard 1: (_Abrupt Tone_) Hey Pal!, You think its funny to piss on your neighbours lawn! I don't got time for shit heads like you. 
-Inmate in background: (_Screaming_)
-Guard 1 turns around and walks over to door of screaming inmates cell.
-<User prompt to "Press WASD to move around" appears
-<User prompt to "
+* Guard 1: (_Abrupt Tone_) Hey Pal!, You think its funny to piss on your neighbours lawn! I don't got time for shit heads like you. 
+* Inmate in background: (_Screaming_)
+* Guard 1 turns around and walks over to door of screaming inmates cell.
+* <User prompt to "Press WASD to move around" appears
+* <User prompt to "
