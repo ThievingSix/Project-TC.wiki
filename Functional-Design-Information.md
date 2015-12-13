@@ -65,6 +65,10 @@ Guards have a cone of vision, stepping inside the cone of vision triggers their 
     + Hidden - The guard is unaware of the player.
     + Alerted - The guard will actively search for the player. Upon finding them they will attack the player if they are hostile, or attempt to restrain the player and take them to the SHU. It is triggered by the player committing an offence or making a noise, or entering the guards cone of vision. 
 
+To avoid detection by a guard, a player uses a combination of stealth mechanics.
+* Movement - generates noise, running, more than walking, and walking more than crouching. The most effective way to move is by crouching. However if a guard sees or hears you crouching or running, they will become cautious.
+* Light/Dark - moving in the dark makes it more difficult for guards to see you. Crouching in the dark
+
 ##Game Physics and Statistics
 ##Artificial Intelligence
 ##Multiplayer
