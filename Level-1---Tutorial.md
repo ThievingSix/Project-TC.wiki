@@ -10,8 +10,7 @@ The player wakes up inside a prison cell, a guard speaks to him, prompts appear 
 
 <Scene Loads> User movement is locked until first prompt appears
 * Guard 1: (_Abrupt Tone_) Hey Pal!, You think it's funny to piss on your neighbours lawn! I don't got time for shit heads like you. 
-* Inmate in background: (_Screaming_)
-* <User prompt to "Press WASD to move around" appears> 
+* Inmate in background: (_Screaming_)* <User prompt to "Press WASD to move around" appears> 
 * Guard 1: {Guard turns around} (_Abrupt Tone_) SHUT THE HELL UP!
 * Guard 1 pulls phone out of pocket and looks at it within reach of players cell.
 * <User prompt to "Find a way to escape appears">
