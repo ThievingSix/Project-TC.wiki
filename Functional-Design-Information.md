@@ -43,10 +43,11 @@ Relationships and trading
 Stealth
 
 ##Game Physics and Statistics
-#Artificial Intelligence
-#Multiplayer
-#User Interface
-#Flow Chart
-#Functional Requirements
-#Mockups
-#GUI Objects
+##Artificial Intelligence
+##Multiplayer
+There are no plans for multiplayer.
+##User Interface
+##Flow Chart
+##Functional Requirements
+##Mockups
+##GUI Objects
