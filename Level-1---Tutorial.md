@@ -6,6 +6,11 @@ The purpose of this level is to serve as a tutorial and to demonstrate the basic
 ###Scenario
 The player wakes up inside a prison cell, a guard speaks to him, prompts appear for the tutorial
 
+###Events
+-Player Steals Guard's Keys
+-Player Exits Cell
+
+
 ###Dialogue and User Prompts
 
 _Scene Loads User movement is locked until first prompt appears_
@@ -14,11 +19,11 @@ _Scene Loads User movement is locked until first prompt appears_
 * Inmate in background: (_Screaming_)
 * **User prompt to "Press WASD to move around" appears**
 * Guard 1: {Guard turns around} (_Abrupt Tone_) SHUT THE HELL UP!  
-EVENT: Guard 1 pulls phone out of pocket and looks at it within reach of players cell.
+EVENT: Guard 1 pulls phone out of pocket which causes him to drop keys near player cell. Guard Walk along corridor to answer phone.
 * **User prompt to "Find a way to escape appears"**  
----- Action pauses until user hovers cursor over guard's keys on the guard's belt ---
+---- Action pauses until user hovers cursor over guard's keys on the ground ---
 * **User prompt to "Press F to pick up"**  
-EVENT: Guard 1 walks over to door of screaming inmates cell to look.
+EVENT: Guard stops along one way of the corridor blocking access but is distracted by phone call giving player chance to escape.
 * **User prompt to "Find a way to escape the cell"**  
 --- Action pauses until user hovers over keyhole ---
 * **User prompt to "Press E to unlock the door"***  
