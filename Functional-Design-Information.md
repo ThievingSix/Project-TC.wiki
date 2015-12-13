@@ -56,7 +56,7 @@ Guards have a cone of vision, stepping inside the cone of vision triggers their 
     + Hidden - The guard is unaware of the player.
     + Cautious - The guard has seen the player and will turn towards them and attempt to investigate. Walking into the guards cone of vision or making a noise triggers this state. If a player commits an offence when the guard is cautious the guard will react. If the guard finds a player while in cautious mode, they will return them to their cell. 
     + Alerted - The guard will actively search for the player. Upon finding them they will attack the player if they are hostile, or attempt to restrain the player and take them to the SHU. It is triggered by the player committing an offence
-* Lockdown
+* Lockdown - Activated when the prison is in lockdown.
     + Hidden - The guard is unaware of the player.
     + Alerted - The guard will actively search for the player. Upon finding them they will attack the player if they are hostile, or attempt to restrain the player and take them to the SHU. It is triggered by the player committing an offence or making a noise, or entering the guards cone of vision. 
 
