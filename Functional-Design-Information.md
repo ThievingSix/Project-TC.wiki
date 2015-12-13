@@ -15,13 +15,14 @@ Prisoner starts in a cell > explores cell > finds useful object or is able to ta
 ##Characters
 
 * Include historical characters from prisons as both players and NPC's
+* Nameless, generic gaurds who serve to simply populate the prison
 * Generic guards as well as a guard rank system with unique "wardens"
 * Misc NPC's that are involved in prison events(e.g. doctors, counsellors, visitors etc)
 
 ##Gameplay Elements
 
 ###The Combination System
-The game will contain a basic combination system for combining 2 items together, as well as processing items a certain way e.g. filing down.
+The game will contain a basic combination system for combining 2 items together, as well as processing items a certain way e.g. filing down. 
 
 The combination system is accessed through the inventory by pressing TAB. Dragging an item on top of another valid item, pulls up a prompt asking the user to confirm the new item. In this way, items can be combined recursively, provided they are valid combinations. e.g. dragging a toothbrush onto a razor blade creates a simple shiv. Dragging a simple shiv onto a wooden handle created a knife. 
 
