@@ -8,17 +8,40 @@ The game is organised into levels, with each level being set in historical, or f
 
 Prisoner starts in a cell > explores cell > finds useful object or is able to talk to another character > player follows prison routine > player is able to search common areas during "free time" > must return to cell during other times > items must be stashed or may be confiscated by guards > prisoner finds enough tools to be able to escape > prisoner escapes.
 
-** Random Searches
-** Cover of darkness for exploring "non-accessible" areas.
-** Stealth and relationship mechanics with NPC's.
-
-
+* Random Searches
+* Cover of darkness for exploring "non-accessible" areas.
+* Stealth and relationship mechanics with NPC's.
 
 ##Characters
 
-
+* Include historical characters from prisons as both players and NPC's
+* Generic guards as well as a guard rank system with unique "wardens"
+* Misc NPC's that are involved in prison events(e.g. doctors, counsellors, visitors etc)
 
 ##Gameplay Elements
+
+###The Combination System
+The game will contain a basic combination system for combining 2 items together, as well as processing items a certain way e.g. filing down.
+
+###Tools/Weapons
+
+This section will contain tools/weapons that the player can physically equip and use
+
+**Screwdriver** - A basic tool that can be found around the prison and can be used to pick certain locks, wedge open things and unscrew screws. It may also be used as a weapon that is very effective, but messy. 
+
+**Toothbrush/Toothpaste** - A standard issue toothbrush that all inmates get. Comes with toothpaste. May be fashioned into a weapon by sanding down, or combining with other sharp objects. Ineffective weapon on its own. Can be used for oral hygiene, or general cleaning.
+
+**Nail** - Item that may be found around the prison. Can be attached to other items, or used in crafting.
+
+**Hair Brush**
+Steel Beam
+Dirt/Dust/Sand
+Guns
+
+
+Relationships and trading
+Stealth
+
 ##Game Physics and Statistics
 #Artificial Intelligence
 #Multiplayer
