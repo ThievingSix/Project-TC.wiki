@@ -4,7 +4,7 @@
 The purpose of this level is to serve as a tutorial and to demonstrate the basic mechanics of the game.
 
 ###Scenario
-The player wakes up inside a prison cell, he hears a guard saying he's going away for a long time for what he did. The game prompts the user to move around, and walks them through the tutorial.
+The player wakes up inside a prison cell, a guard speaks to him, prompts appear for the tutorial
 
 ###Dialogue and User Prompts
 
