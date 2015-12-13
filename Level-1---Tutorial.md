@@ -1,7 +1,7 @@
 #The Police Station
 
 ###Introduction
-The purpose of this level is to serve as a tutorial and to demonstrate the basic mechanics of the game.
+The purpose of this level is to serve as a tutorial and to demonstrate the basic mechanics of the game. The tutorial will cover basic concepts, with additional concepts introduced as gameplay continues. The basic concepts include Stealth, Movement, Object interaction and basic combination of items. 
 
 ###Scenario
 The player wakes up inside a prison cell, a guard speaks to him, prompts appear for the tutorial
