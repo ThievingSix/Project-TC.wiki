@@ -23,6 +23,10 @@ Prisoner starts in a cell > explores cell > finds useful object or is able to ta
 ###The Combination System
 The game will contain a basic combination system for combining 2 items together, as well as processing items a certain way e.g. filing down.
 
+The combination system is accessed through the inventory by pressing TAB. Dragging an item on top of another valid item, pulls up a prompt asking the user to confirm the new item. In this way, items can be combined recursively, provided they are valid combinations. e.g. dragging a toothbrush onto a razor blade creates a simple shiv. Dragging a simple shiv onto a wooden handle created a knife. 
+
+Right clicking an item opens a context menu where the user may select the "process" option and a list of relevant processing options will appear. This will depend on the object, e.g. a toothbrush may be sharpened
+
 ###Tools/Weapons
 
 This section will contain tools/weapons that the player can physically equip and use
