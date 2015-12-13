@@ -27,21 +27,21 @@ The game will contain a basic combination system for combining 2 items together,
 
 This section will contain tools/weapons that the player can physically equip and use
 
-**Screwdriver** - A basic tool that can be found around the prison and can be used to pick certain locks, wedge open things and unscrew screws. It may also be used as a weapon that is very effective, but messy. 
+* Screwdriver - A basic tool that can be found around the prison and can be used to pick certain locks, wedge open things and unscrew screws. It may also be used as a weapon that is very effective, but messy. 
 
-**Toothbrush/Toothpaste** - A standard issue toothbrush that all inmates get. Comes with toothpaste. May be fashioned into a weapon by sanding down, or combining with other sharp objects. Ineffective weapon on its own. Can be used for oral hygiene, or general cleaning.
+* Toothbrush/Toothpaste - A standard issue toothbrush that all inmates get. Comes with toothpaste. May be fashioned into a weapon by sanding down, or combining with other sharp objects. Ineffective weapon on its own. Can be used for oral hygiene, or general cleaning.
 
-**Nail** - Item that may be found around the prison. Can be attached to other items, or used in crafting.
+* Nail - Item that may be found around the prison. Can be attached to other items, or used in crafting.
 
-**Comb/Hair Brush** - A Comb available for purchase from some prison stores, or found around the prison. May be fashioned into a weapon by sanding down, or combining with other sharp objects. Ineffective weapon on its own. Can be used for hair styling.
+* Comb/Hair Brush - A Comb available for purchase from some prison stores, or found around the prison. May be fashioned into a weapon by sanding down, or combining with other sharp objects. Ineffective weapon on its own. Can be used for hair styling.
 
-**Steel Bar** - A weapon that can be created by breaking a steel object like a pipe or jail bars. Very deadly weapon, but messy. Can be sharpened. 
+* Steel Bar - A weapon that can be created by breaking a steel object like a pipe or jail bars. Very deadly weapon, but messy. Can be sharpened. 
 
-**Dirt/Dust/Sand** - Environment "blocks" that can be gained from digging or breaking objects. Can be placed to build tunnels etc.
+* Dirt/Dust/Sand - Environment "blocks" that can be gained from digging or breaking objects. Can be placed to build tunnels etc.
 
-**Guns and Grenades** - May include sniper rifle, shotgun, and regular pistol. Very Deadly but exceptionally rare, only found on guards in guard towers, or in the armory. Tear gas and smoke may also be found.
+* Guns and Grenades - May include sniper rifle, shotgun, and regular pistol. Very Deadly but exceptionally rare, only found on guards in guard towers, or in the armory. Tear gas and smoke may also be found.
 
-**Ammunition** - Most common is rubber bullets, which are non lethal but will stun. Ammunition is locked behind a second door in the armory. 
+* Ammunition - Most common is rubber bullets, which are non lethal but will stun. Ammunition is locked behind a second door in the armory. 
 
 ###Relationships and trading
 
@@ -49,8 +49,11 @@ This section will contain tools/weapons that the player can physically equip and
 Guards have a cone of vision, stepping inside the cone of vision triggers their attention. There are three alert levels, and three guard vigilance levels. This section will detail them.
 
 * Normal - This vigilance level exists during the day and during times when prisoners are free to roam.
-    + 
+    + Hidden - The guard is unaware of the player.
+    + Cautious - The guard has seen the player and will turn towards them, but will not investigate further. Walking into the guards cone of vision triggers this state. If a player commits an offence when the guard is cautious, the guard will react.
+    + Alerted - The guard will actively search for the player. Upon finding them they will attack the player if they are hostile, or attempt to restrain the player and take them to the SHU.
 * Vigilant
+    +
 * Lockdown
 
 ##Game Physics and Statistics
