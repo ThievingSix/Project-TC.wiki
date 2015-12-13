@@ -45,7 +45,7 @@ Stealth
 ##Game Physics and Statistics
 ##Artificial Intelligence
 ##Multiplayer
-There are no plans for multiplayer.
+This game will be single player only
 ##User Interface
 ##Flow Chart
 ##Functional Requirements
