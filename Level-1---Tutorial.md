@@ -16,11 +16,13 @@ The player wakes up inside a prison cell, a guard speaks to him, prompts appear 
 
 EVENT: Guard 1 pulls phone out of pocket and looks at it within reach of players cell.
 * **User prompt to "Find a way to escape appears"**
----- Action pauses until user hovers cursor over guard's keys on the guards belt ---
+
+---- Action pauses until user hovers cursor over guard's keys on the guard's belt ---
 * **User prompt to "Press F to pick up"**
 
 EVENT: Guard 1 walks over to door of screaming inmates cell to look.
 * **User prompt to "Find a way to escape the cell"**
+
 --- Action pauses until user hovers over keyhole ---
 * **User prompt to "Press E to unlock the door"***
 
