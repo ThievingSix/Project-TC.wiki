@@ -48,15 +48,15 @@ This section will contain tools/weapons that the player can physically equip and
 ###Stealth
 Guards have a cone of vision, stepping inside the cone of vision triggers their attention. There are three alert levels, and three guard vigilance levels. This section will detail them.
 
-* Normal - This vigilance level exists during the day and during times when prisoners are free to roam.
+* **Normal **- This vigilance level exists during the day and during times when prisoners are free to roam.
     + Hidden - The guard is unaware of the player.
     + Cautious - The guard has seen the player and will turn towards them, but will not investigate further. Walking into the guards cone of vision triggers this state. If a player commits an offence when the guard is cautious, the guard will react.
     + Alerted - The guard will actively search for the player. Upon finding them they will attack the player if they are hostile, or attempt to restrain the player and take them to the SHU. It is triggered by the player committing an offence
-* Vigilant - This level exists during the night, or when players are not free to roam, but the prison is not in lockdown.
+* **Vigilant **- This level exists during the night, or when players are not free to roam, but the prison is not in lockdown.
     + Hidden - The guard is unaware of the player.
     + Cautious - The guard has seen the player and will turn towards them and attempt to investigate. Walking into the guards cone of vision or making a noise triggers this state. If a player commits an offence when the guard is cautious the guard will react. If the guard finds a player while in cautious mode, they will return them to their cell. 
     + Alerted - The guard will actively search for the player. Upon finding them they will attack the player if they are hostile, or attempt to restrain the player and take them to the SHU. It is triggered by the player committing an offence
-* Lockdown - Activated when the prison is in lockdown.
+* **Lockdown **- Activated when the prison is in lockdown.
     + Hidden - The guard is unaware of the player.
     + Alerted - The guard will actively search for the player. Upon finding them they will attack the player if they are hostile, or attempt to restrain the player and take them to the SHU. It is triggered by the player committing an offence or making a noise, or entering the guards cone of vision. 
 
