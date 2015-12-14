@@ -7,8 +7,8 @@ The purpose of this level is to serve as a tutorial and to demonstrate the basic
 The player wakes up inside a prison cell, a guard speaks to him, prompts appear for the tutorial
 
 ###Events
--Player Steals Guard's Keys
--Player Exits Cell
+* -Player Steals Guard's Keys
+* -Player Exits Cell
 
 
 ###Dialogue and User Prompts
