@@ -82,9 +82,16 @@ The game will feature a combat system. This is implemented in two main ways, thr
 * Guns - if a player obtains a gun of any kind, and if they fire it, all guards will be alerted and the prison will enter lockdown. Guns should only be used in extreme circumstances. 
 
 ##Artificial Intelligence
+
+Will be divided into two streams, Fixed and Random.
+* Fixed - Some guards will have fixed positions or fixed patrol routes and will not deviate from them unless alerted.
+* Random - Some guards will perform random patrols of areas of the prison, if they find anything out of place, the prison will enter lockdown and prisoners will be searched. 
+
 ##Multiplayer
 This game will be single player only
+
 ##User Interface
+The user interface will be minimalistic, and the player can only hold 3 objects at a time. Any other objects must be stashed in storage areas. Picking up objects will be performed by holding the F key. Throwing objects will be performed by clicking mouse1. Clicking will also be used to attack or perform the function of the tool the user currently has equipped.
 ##Flow Chart
 ##Functional Requirements
 ##Mockups
