@@ -67,9 +67,20 @@ Guards have a cone of vision, stepping inside the cone of vision triggers their 
 
 To avoid detection by a guard, a player uses a combination of stealth mechanics.
 * Movement - generates noise, running, more than walking, and walking more than crouching. The most effective way to move is by crouching. However if a guard sees or hears you crouching or running, they will become cautious.
-* Light/Dark - moving in the dark makes it more difficult for guards to see you. Crouching in the dark
+* Light/Dark - moving in the dark makes it more difficult for guards to see you but does not change noise levels. Crouching in the dark makes you invisible to guards, walking in the dark results in guards taking longer to notice you. Running in the dark negates the effects of the darkness.
+* Stealth Combat - it will be possible to knock out or kill guards whilst crouching in stealth through a stealth attack mechanic which must be performed whilst the player is in a hidden state, however bodies must be well hidden. If a body is found, the prison will enter lockdown and guards will search the prison until the weapon is found. 
 
 ##Game Physics and Statistics
+
+###Movement
+Movement is possible through a WASD system. The game will feature a look around corners mode by pressing Q or E. Jump will be possible through SPACEBAR, whilst crouch will be implemented with CTRL. To run the player will hold SHIFT and to walk they will release SHIFT. 
+###Collision
+The game will feature real world physics. Falling from large heights will result in death. Objects will be able to be picked up and moved, provided they are not heavier than an average person could lift. All walls and objects will have a collider. 
+###Combat
+The game will feature a combat system. This is implemented in two main ways, through shooting projectiles(guns) or through melee combat. 
+* Melee Combat - will occur with melee weapons and over a short range. This will be the most common method of combat, however the game will actively discourage open combat, and guards will be difficult to overpower without stealth attacks. 
+* Guns - if a player obtains a gun of any kind, and if they fire it, all guards will be alerted and the prison will enter lockdown. Guns should only be used in extreme circumstances. 
+
 ##Artificial Intelligence
 ##Multiplayer
 This game will be single player only
