@@ -7,9 +7,16 @@ The purpose of this level is to serve as a tutorial and to demonstrate the basic
 The player wakes up inside a prison cell, a guard speaks to him, prompts appear for the tutorial
 
 ###Events
-* Player Steals Guard's Keys
+* Player Steals Guard's Keys to escapes
 * Player Exits Cell
-* 
+* Player sneaks around guard and exists initial cell area
+* Player moves towards store rooms and finds bobby pin
+* Player comes out of store room and is prompted to hide behind near by boxes from guards who are walking past
+* Player is prompted to sneak out of room and to find the keys for the garage in sargents office
+* Player picks lock on sergeant's office door
+* Once inside guards walk past sergeant's office door without looking inside
+* Player finds keys and has to sneak behind two guards walking back towards the garage. Alternatively player may walk through male/female change area and conference room, but will be caught. 
+*Player uses garage door keys on garage door and enters garage area and escapes through exterior gate behind cops that have opened it.
 
 
 ###Dialogue and User Prompts
