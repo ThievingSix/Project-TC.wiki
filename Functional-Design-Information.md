@@ -73,7 +73,7 @@ To avoid detection by a guard, a player uses a combination of stealth mechanics.
 ##Game Physics and Statistics
 
 ###Movement
-Movement is possible through a WASD system. The game will feature a look around corners mode by pressing Q or E. Jump will be possible through SPACEBAR, whilst crouch will be implemented with CTRL. To run the player will hold SHIFT and to walk they will release SHIFT. 
+Movement is possible through a WASD system. The game will feature a look around corners mode by pressing Q or E. Jump will be possible through SPACEBAR, whilst crouch will be implemented with CTRL. To run the player will hold SHIFT and to walk they will release SHIFT. The player can move the camera using the mouse. 
 ###Collision
 The game will feature real world physics. Falling from large heights will result in death. Objects will be able to be picked up and moved, provided they are not heavier than an average person could lift. All walls and objects will have a collider. 
 ###Combat
