@@ -6,7 +6,7 @@ The purpose of this level is to serve as a tutorial and to demonstrate the basic
 ###Scenario
 The player wakes up inside a prison cell, a guard speaks to him, prompts appear for the tutorial
 
-###Events
+###Event Summary
 * Player Steals Guard's Keys to escapes
 * Player Exits Cell
 * Player sneaks around guard and exists initial cell area
@@ -17,6 +17,24 @@ The player wakes up inside a prison cell, a guard speaks to him, prompts appear 
 * Once inside guards walk past sergeant's office door without looking inside
 * Player finds keys and has to sneak behind two guards walking back towards the garage. Alternatively player may walk through male/female change area and conference room, but will be caught. 
 *Player uses garage door keys on garage door and enters garage area and escapes through exterior gate behind cops that have opened it.
+
+###Map
+
+**Room Assets**
+- Sergeant's office
+- Detectives office
+- Conference/Briefing Room
+- Cell 1-4
+- Fingerprint room and custody office
+- Male/Female Changerooms
+- Communications(radio) room
+- Offices for police and admin
+- 3 interview rooms
+- 3 store rooms
+- a solicitors room
+- Garage
+- Canteen and kitchen
+- front office and reception area
 
 
 ###Dialogue and User Prompts
