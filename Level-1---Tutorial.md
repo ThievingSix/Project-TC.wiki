@@ -21,10 +21,17 @@ The player wakes up inside a prison cell, a guard speaks to him, prompts appear 
 ###Map
 
 **Room Assets**
+- 4 Cells
+    - Bench
+    - Sink/toilet
+    - Window
 - Sergeant's office
+    - Work Desk with computer, papers, stapler, hole punch, hand cuffs, flash light, small book
+    - Room bookshelves, filing cabinets, Clock, coat rack with coat.
 - Detectives office
+    - Similar to Sergeants desk and office, more files and evidence bags.
 - Conference/Briefing Room
-- Cell 1-4
+
 - Fingerprint room and custody office
 - Male/Female Changerooms
 - Communications(radio) room
